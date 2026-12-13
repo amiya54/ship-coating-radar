@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-04",
+ "updated": "2026-12-13",
  "issues": [
   {
    "date": "2026-11-11",
@@ -1618,6 +1618,140 @@
     "watching": 4,
     "new": 2,
     "pool": 4,
+    "closed": 0
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "items": 17,
+   "events": [
+    {
+     "cite": 1,
+     "title": "NRL Researchers Uncover Bacterial Resistance That Could Challenge Navy Ship Coatings [Image 6 of 6] - DVIDS",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOa1VINzctQjR4eXRrRko0LW5kaUlqSjBaZlBZYk5WRTZDbkRTTHF6M1o4YXlUYWJVckNYaGZFZW9NVWlmWGkwMU1LbDQ2NzBoSjZlQy14TEdKZ0xWX2dYak4ySU1KdWlDQUlxNndSa25DM2VYRGMwdDdwT3ktVmJ0bTlHSzdGMGk2ZzZtSHZtX1BUM3U5MGsyNXdad0p1WE5lZ3lyYzZDMTM4Q0xmT1dlQWItaW8tbndhMEZj?oc=5",
+     "src": "GN · 防污底公约与生物杀灭剂",
+     "stage": "other"
+    },
+    {
+     "cite": 2,
+     "title": "Registration Opens for AMPP Maritime Coatings Contractor Forum in Mobile - The Detroit News",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTjJYcnYzelI4X1V4TDA2Z0l3aXBCeGJJNjVUQXBMVFJLSUZ2VEFTR3I0OHR0TERqNDh5UlowXzRDWno3UWw0MG9VTk5QLThfMFV1VDBvSVhabGdkM21WbWZDV0NqcXFzYWNUTTZxTnFsZFJteG5pdzd3b1RmZnEzTENHM3BOc0dXS1doZzVtQ1cxc2lvcXppQ3VnOVBmVGM2d2V2cldmYzhvVklMclNoY00wZGh1QTd2SVR5NEdFVHlzZUstRUl3?oc=5",
+     "src": "GN · 船厂喷涂与表面处理",
+     "stage": "planned"
+    },
+    {
+     "cite": 3,
+     "title": "KCC Wins World-Class Product Status for Ceramics, Marine Coatings - Seoul Economic Daily",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMGFHR1M3ZEdVcGtCNEotQUZQaEZVUU4tVHdpbWQ1NzhsZlkzQ18tdWZQZ3hPNWJ1NEZrQUtWam9oTURZaFM4cW1YejlTZGFoRGFmMk56RXM5a0NuZXo0SHNUOE13TFVZdzRCSlB1MkdqUHRkZVhNeEVFTjFrR0k3bllvV2dHSGtfNW50dC14MFFVS0tMcmE4TUpuT3laTTQ?oc=5",
+     "src": "GN · 船舶涂装总览",
+     "stage": "other"
+    },
+    {
+     "cite": 4,
+     "title": "KCC's ceramics, marine coatings named world-class products for 18th consecutive year - 헤럴드경제",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1kVll3eE5seDZKbW9KdnZ5M2xzREozREFmWkEzQ1RoRFJLUFA0bW5xOUpKckhrbGRmWGJIbUVYUnFyTTFpSHVGcmdLbW9xRmVSZ0M3QmEwMA?oc=5",
+     "src": "GN · 船舶涂装总览",
+     "stage": "other"
+    },
+    {
+     "cite": 5,
+     "title": "Nippon Paint Marine Malaysia Partners with Shin Yang Trading - Coatings World",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYThFdDI5U1FpTmpOX3dOMWY4SDBvT0t6Mjc4ckFSdG5vOThkSjdwUmUyb3BZeWhQUU5ya2ZoZmdiUzFVaUxFbG5xUWF0aGdkZUdHSHlVMW02blZUSXNLTXlGVldKMEdxZnRhd2wtUG5IUGlSSmh2MDQxNm5DSHpsMEI4T0QxTWJ4emw5ckxQSWZKNGlTRWlNTURGeFVGVkFPenlJQTRHcUM?oc=5",
+     "src": "GN · 涂料供应商动态",
+     "stage": "other"
+    },
+    {
+     "cite": 6,
+     "title": "VESSEL REVIEW | Lucayan – Grand Bahama Shipyard acquires floating dry dock with 130,000-tonne lifting capacity - Baird Maritime",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPa2RlNjFyUzhQWWEwVGdkM1hRSV9KZUNDc1plaTMtMzluZG1FV1MwT1JQNVI3UkdJdEVQR2xSM2JiZWZkVDVNMUdqY2plaVBBODREWHk4bXJpcHFjcU9nMVV2MUxaQzlibTdmSmRMS3RQUHNhS0x4NGhWZFRFdjlYd0lnd0ZaSEpwNS1CbllCalpmQkxYQXl1U1Rn0gGnAUFVX3lxTE1hdi0waDU2V0kzMGhxWlNvTVdsTUV2TEdCV1pKb2JPSFZKdFlIS0Y0NWZ1WXZVVlZEa1NQSHJRZklPa3p1MGJDd1pFdUo5WTYyWFNNcWkyMnZXWm1TQ0ZaS0hXVWJXUm1iU1pCVm8wV3VwQzlkQXlBYWxIN1hIQlZ6ZHNCUzdlNm1LQ3JUeHgwUHJXWnNhMWgzaVBTMGNWLTY0dWwzM0ZJ?oc=5",
+     "src": "GN · 船厂涂装与干坞作业",
+     "stage": "other"
+    },
+    {
+     "cite": 7,
+     "title": "Propspeed coating delivers 1.8-point efficiency benefit in trial - The Motorship",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOThkV0YtUXhJOEM2eEdhbndJdnIzeWRnUTNhNDM5amh3aWtNeGdLRHNrNkJMaWtDQmJ5dGdfU1R0VTVsUlI2ZEVTVzdERS1LUnFoTnJ0a2VkbGNCbHNtN2ptS1VJUF9TNUNkcFdUUVllRGdTWTYyc1RqdkZmOGFqeWJfOWxwOVFPVlp4M1NxUWl3Q3ZNZmdJWksyQ25PRDRPY2hESTh0Q05tcWFBUXE1anJYMA?oc=5",
+     "src": "GN · 船体清洁与污损管理",
+     "stage": "testing"
+    },
+    {
+     "cite": 8,
+     "title": "Nordmann Expands Coatings Portfolio in Türkye with Eternal Materials Partnership",
+     "url": "https://www.european-coatings.com/news/markets-companies/nordmann-expands-coatings-portfolio-in-turkye-with-eternal-materials-partnership/",
+     "src": "European Coatings",
+     "stage": "planned"
+    },
+    {
+     "cite": 9,
+     "title": "Chugoku Marine Paints (TSE:4617) Stock Looks About Right At This Price - Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdE1NMEwtTUFMcDV0TTJSRGI1LTh4Z2Q1OXhMNjRnU0xvUzVSeTBxSENRV3BQMnJLR05zZVJFeTYtOE1pVlpodmEzbFNBSksxN0lCbEVkeHBZa2ljYmhSU281X3Z6RUw1ZXVUR1lBMU5wRWR5TU1qeU1XZFBUUUN6WUp0a0VTakwtUnBmXzVUWGFxV1AzendnSnlqVQ?oc=5",
+     "src": "GN · 涂料供应商动态",
+     "stage": "other"
+    },
+    {
+     "cite": 10,
+     "title": "The Drydock Overrun Starts Weeks Before the Ship Arrives - The Maritime Executive",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRkZTZnRxRFhqYk9xOTZSSXNDT3ZXTHpZeFNGOTFlMEp1WFBPdnpKeG14a1F2U19sWU5Ud29rRzVBUGVSaFhDNXE2WnVpT2pIN1I2a2g2Z1p5ODdobFJ4YnRWYXlQbmpWTmdIMHo2anpnOFFOQzk2YlJ2T3pKSXJhT3dDRVhBQUxLbllRZmVQSEJoTFpfdncxZ2xtRUpQS2s?oc=5",
+     "src": "GN · 船体清洁与污损管理",
+     "stage": "operating"
+    },
+    {
+     "cite": 11,
+     "title": "NRL Finds Marine Bacteria Resist Copper Coatings On Navy Ships - Ocean News & Technology",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQzJFSHI0akNDMTJ2TXg5aDVseDlQbzN6bm1mTHlOY0JtSnp3eHZGSnlibDhwcTZLTS1RYmVQTDhGYWRXTVBWU3RtUklRQVFXTVlDRGhvVVNsakt3TFZHak5fc2IzZkdDaEdTT2U3NHh0SXFqck5WV01UUlFhc1RVQTZCbms2cTI2N3k1MjJvaDVveUVlSjVHa1AwSUctNV9aQTZpV3pTN3AyNjRGelE?oc=5",
+     "src": "GN · 船舶涂装总览",
+     "stage": "other"
+    },
+    {
+     "cite": 12,
+     "title": "Antifouling Coatings Market Forecast to 2035: Fuel-Saving Hull Technologies Drive Growth - News and Statistics - IndexBox",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT0pnOVFnYUoySjNkYnlydGNZZFFTcGVld2Z2NTVQSE1DS2hPOUhXcEJBRVoyV09lWkhUandhTlRnMUp5ZVJMc2VoNDByNWMtZG5TdXVRd0pLLVZESTBOLUE0LWNSUW91WWVMWW9jbUJ0LVhCdzI2MUgzVHBGRzhjRFFOUWU2bGpaYTJnQ19yYzVmTGUwLTZpRlZnMlFNLW1tYVNuMU5mY1haY0M1dktjMUhyb092MHc?oc=5",
+     "src": "GN · 船舶涂装总览",
+     "stage": "other"
+    },
+    {
+     "cite": 13,
+     "title": "防污涂料市场2035年展望：节能船体技术驱动增长 - 新闻和统计 - IndexBox",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZUR1OWVsYmVsd21UWHFWRDE3aUYxckpMSjVsaEd4dUhhYnBkQ0R1NDBQbkhjQUtqT0ZtR0M5Z2xDTXNTOWhZSmZhYW16Q0lsd2RNUExOSnN5VEhpTFZza1ZnR3JPQnU3M01ncXB1SFhfdjFaVjVxZzlPendtblBSZFc2Z05sb21pS29MSTRzWktmMWF2aGNhZUxSN3NpXzhNZXZFOHYxUFlQYjk4SkRSYXc0YVNuQUFRbWxCWXpGWWNUUQ?oc=5",
+     "src": "GN · 船舶涂装工艺中文",
+     "stage": "other"
+    },
+    {
+     "cite": 14,
+     "title": "Antifouling Coatings Market in Mexico: Size, Trends and Forecast to 2035 - IndexBox",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb1BaN3pnZWdSRWdfZ0ZKZ3JIZXRtM0E3c2FQWkNHTDRhb2JZSGhPaTR6TnNMNUkwaVlTc0ZKa1FmT3I1NHZqVGt2SVdkcU5jVUl2VmNaQS1PWTlFcVJOSFpsbGgwa2wwRldnbmR3eUZOeGJPdUtGRE9jZEVzdklZc20wZmxaMEstNG43ZUFUM3Bfc1I4dmZYMGhJcUFFWHpkSlBYRnJPdmItNXhR?oc=5",
+     "src": "GN · 船舶涂装总览",
+     "stage": "other"
+    },
+    {
+     "cite": 15,
+     "title": "AkzoNobel launches a biocide-free antifouling paint for recreational boats - Idéal Investisseur",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcWtnVjJOSHpQTThBQm5rdzYtd2NzbEo3U0VMdHNqbGFjemdFWjBQOGhIbUtEVUtMSEluNVloRHUwdXQ2RkJUWXFPX1dYRVV0MkhBMWhWejJGNzVyVUU1bHlJSlpDRTY1SnpLMWtFeTRCWnRyMV9tclFNVW4wWWhENXM1VnZNSDJHeW1GZmZyYm9waDFjekNWQjBXUmx2RmZfWTcxRXJhTzBFTDRuY0gyMEFqeUV4NndGeFFlYzdPSGdJWWd4LS1vTk5FVkk5UQ?oc=5",
+     "src": "GN · 防污底公约与生物杀灭剂",
+     "stage": "operating"
+    },
+    {
+     "cite": 16,
+     "title": "Ardmore Shipping drives industry adoption of practical in-water hull cleaning guidelines - Traders Union",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORWhOeVYwWlpDcDFNdXlIMU1yQ2xYUXdIUHM5LVFPQ1JYcEtRT09LaVJmUnowNU1TZWlqVnNHV0RMMmV3cDhFS3VmUHBIeXBmYTBXLURyZ2EyT1pFZGdwUHp5eHkyZGR5TXJ1cHRJMW9mZkFDTnhka0pOcFliZkl6em8wLThOamdGWjRn?oc=5",
+     "src": "GN · 防污底公约与生物杀灭剂",
+     "stage": "policy"
+    },
+    {
+     "cite": 17,
+     "title": "AMPP Advances Maritime Corrosion Management and Sustainability Through Three IMO Technical Papers - The Detroit News",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdERNcVFRZ3NvQm1OOVdoekw5QXRFQ3VscDZkcmtnM1FMYzdEbVlZME1UNk93cF9RYVJ0V0ZhMGNfdWpjSGNXQ2dXMHRLSVVfekdHQVpQX29PY3NzVk9pTzNhcU9IMmpjakNDbmFrQ3Bnc1FuRGM4M0p6STV6cGg1dHFSNWcxSFpzV1czeWctaW9GZUlYeUxGOWF3Y2xpWnU4bnFPWW5NeUNaVEFsQ0ZDZ1NGZWVuTGotM2JHWGUzMkNTUFloa0RNNG96YWdrZ2p0ZEhGcTEydzZvNW9FNHlmU0RpZTgwV1FR?oc=5",
+     "src": "GN · IMO决议与涂层生效",
+     "stage": "other"
+    }
+   ],
+   "summary": {
+    "done": 0,
+    "policy": 0,
+    "progress": 2,
+    "watching": 7,
+    "new": 0,
+    "pool": 3,
     "closed": 0
    }
   }

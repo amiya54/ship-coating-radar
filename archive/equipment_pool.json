@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-04",
- "ai_summary": "从近一年清单看，五条装备线冷热不均。激光除锈与清洗方面，清单有舟山中远海运重工64000吨散货船项目采用激光洗锈（2026-11-16），以及新一代双高脉冲船舶涂装激光清洗设备正式发布（2026-11-10）。前者是实船项目应用，后者是新品发布，报道仅两条，成熟度宜判为早期至试点，尚不能视为批量成熟。对造船线可用于分段、焊缝和局部除锈清洗，对修船坞可用于外板局部锈蚀与涂装前处理，但需结合基材和工况验证。\n\n超高压水、干冰、海绵除漆方面，该线近一年未见报道，清单中也没有明确指向这三类介质的除漆事件。常识推断，修船坞对超高压水除漆和局部干冰、海绵清洗有现实需求，但近一年清单不能证明其已形成装备应用热点；造船线可用于局部清洗，修船坞适用性更强，均需另行设备验证。\n\n喷砂抛丸与磨料方面，清单显示行业在用抛丸机器人和机器人喷砂设施：沪东中华完成国产化抛丸机器人实船应用试验（2026-10-26），C&C Marine and Repair的机器人喷砂设施完成700艘驳船（2026-04-28），HII、Seaspan推进机器人喷砂涂装，韩华费城造船厂推进扩大喷砂作业区（2026-10-26）。抛丸机器人有实船试验，固定式机器人喷砂设施有累计处理量，成熟度相对较高；但磨料本身近一年未见单独报道。该线适合造船线分段和舱室抛丸，也适合修船坞外板、舱室喷砂，修船需强调船型多变与环保配套。\n\n机器人与自动化作业方面，报道密度最高：海桓科技进博会首发船底除锈与涂装机器人（2026-11-08），具身智能船舶喷涂机器人亮相（2026-10-17），Raise Robotics开发船厂涂装机器人（2026-09-16），川崎重工在坂出实证焊接·涂装自动化机器人（2026-08-26），HD现代三湖等以AI网络控制焊接涂装机器人（2026-07-14），HII、Seaspan也把机器人用于打磨、喷砂和涂装（2026-04-09、2026-02-26）。整体处于实证、首发、合作推广并行，部分喷砂设施已见累计应用，但船底除锈涂装和具身智能仍属早期。造船线适合焊接、涂装、打磨的固定工位和智能基站；修船坞适合船底、外板、舱室移动作业，但需柔性适配。\n\n喷涂与固化设备方面，清单有PPG静电喷涂在海洋工业应用的白皮书（2026-06-02），以及多处喷涂机器人、涂装自动化事件，如海桓船底涂装、具身智能喷涂、川崎和HD现代涂装机器人、Seaspan与HII机器人涂装。喷涂设备处于推广、首发和实证阶段，静电喷涂有白皮书但未见实船批量报道；固化设备在清单中未见单独报道，成熟度信息不足。对造船线，喷涂机器人更适合分段和标准化区域；修船坞适合船底和外板，但固化设备需另行验证。",
- "ai_date": "2026-12-04",
+ "updated": "2026-12-13",
+ "ai_summary": "激光除锈与清洗：2026-11-16舟山中远海运重工64000吨散货船项目用激光“洗”锈新工艺，属修船实船应用；2026-11-10新一代双高脉冲船舶涂装激光清洗设备正式发布，仍属设备发布。该线报道不密，成熟度判为早期偏试点。修船坞用于局部除锈、涂层清除更直接；造船线可作分段涂装前局部处理，但证据主要在修船，仍需验证。\n\n超高压水/干冰/海绵除漆：该线近一年未见报道。常识推断：此类低尘低磨料除漆在修船坞局部除漆和敏感区域有应用空间，但清单不能证明成熟度或批量应用。\n\n喷砂抛丸与磨料：报道最密。沪东中华完成国产化抛丸机器人实船应用试验（2026-10-26），属试验；C&C Marine and Repair机器人喷砂设施已完成700艘驳船（2026-04-28报道），呈批量应用；Seaspan以150万美元协议推进喷砂喷漆自动化（2026-02-19），HII、韩华费城亦推进喷砂/涂装区或表面处理自动化。成熟度相对较高，尤其机器人喷砂设施；国产抛丸机器人仍在实船试验。造船线适合钢板预处理、分段抛丸；修船坞适合驳船、船壳大面积喷砂及固定式机器人喷砂房。\n\n机器人与自动化作业：报道密度高但阶段分化。三星重工推进焊接涂装检测高风险作业机器人化，川崎重工在坂出实证焊接·涂装自动化并开发AI，HD现代三湖等建AI网络控制焊接涂装机器人；另有智能基站、Raise Robotics涂装机器人开发、海桓科技平底防腐机器人全球首发、具身智能船舶喷涂机器人亮相。成熟度处验证/首发/推广期，焊接和固定工位较靠前，涂装机器人多试验或发布；机器人喷砂设施相对成熟。造船线适合固定工位、智能基站下焊接/涂装/检测；修船坞适合平底、船壳移动式机器人，强调适应空间。\n\n喷涂与固化设备：PPG静电涂装应用白皮书属应用论证，非实船批量；机器人喷涂在川崎、HD现代及首发条目中多为验证或发布。固化设备近一年未见专门报道，常识推断修造船固化仍依赖现有涂装房/局部加热条件，清单不能证明新装备成熟。造船线静电涂装和机器人喷涂适合分段/涂装房稳定工况；修船坞适合大面积船壳喷涂，固化需结合坞区条件评估。",
+ "ai_date": "2026-12-13",
  "items": [
+  {
+   "d": "2026-12-03",
+   "t": "삼성중공업, 조선소 고위험 작업 로봇화 추진...용접·도장·검사 자동화 연구 - 세이프티퍼스트닷뉴스",
+   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXYzU4aDlwWktsX2k2dWZmTnNGTk5BSV84SzBCYkZSQ1FoUk9IaG9ZejdUdVJTcmVfUnlJU1A0UEM1RkJLREdOMnFOdmhCT0tjbUh1QUZyZDJpMWpRenZ6TUEtc0RON3JtT1Q2MWR2VQ?oc=5",
+   "s": "韩日检索·韩媒涂装机器人",
+   "tz": "삼성중공업（三星重工）推进船厂高风险作业机器人化，研究焊接涂装检测自动化",
+   "n": 1
+  },
   {
    "d": "2026-11-16",
    "t": "激光“洗”锈！舟山中远海运重工64000吨散货船项目用上新工艺 - 国际船舶网",
@@ -15,14 +23,14 @@
    "t": "新一代双高脉冲船舶涂装激光清洗设备正式发布 - 国际科技创新中心",
    "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xMnNqVVdWd0t5Rktsbjl4TjVyZ2FyRTV3STNraEJDazF0NGExNXY4d0RMeVBpNFpwRzY3bTZ1XzB3MmJuTU5kek1VVElnVXVvY2NpdEtSTV9wbnJ3czEtWXJFeVloYnJHdDFyZ01mRTc?oc=5",
    "s": "船厂检索·大船厂甲",
-   "n": 23
+   "n": 25
   },
   {
-   "d": "2026-11-08",
-   "t": "2026进博会海桓科技首发新机器人，船底除锈与涂装有了新搭档 - 热点科技",
-   "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YdFpaLXE0cXdkUG9QNHBIUHJBRnFnNmhIR090WEpwaV9XY3VRTWx4em9pQm9ySXVmLWZ6bUZuekhWTXVHVV9vS29MNEtfQlU?oc=5",
+   "d": "2026-11-10",
+   "t": "海桓科技进博会全球首发智能平底防腐机器人，船底除锈走向“设备适应空间” - https://www.haijingshe.com/",
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3aC1NQUlaU3RrcjFLTjhIMlBKM3kxaEIzYjBwbldLOFhrV01wUWM4OU9XRzFIWW51RlBodnJENm5CZmp5ZHc0Z0JHcWg1T0F6LU4tYnFJdGc2V1E?oc=5",
    "s": "装备检索·中文除锈喷砂",
-   "n": 1
+   "n": 2
   },
   {
    "d": "2026-10-26",
@@ -44,7 +52,7 @@
    "t": "触摸深蓝丨全球首个！具身智能船舶喷涂机器人亮相2026第四届福建国际海洋装备博览会。_湖北_新闻 - 华人头条",
    "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE45aE1xUFRoNEQ0VjRCbTNLNjNtYjZlTTM0bkFrNGhBY0pydjdSdHdNQUZKQTFRaEtadGJRdjV2N2o5ZmtIVUZlRVlqZk9uZFR5UUVJVFNrdmdfdWdsalE?oc=5",
    "s": "装备检索·中文机器人涂装",
-   "n": 1
+   "n": 2
   },
   {
    "d": "2026-09-16",
@@ -58,7 +66,7 @@
    "t": "“조선소 로봇 용접·도장 작업 애로 없도록”...정부, 지능형 기지국 설치 추진 - 로봇신문",
    "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lUE4zOHE5QTVVZ1ZQa21tSEF0Nm9WdU1kTTdJbF9QcmtqZ00teUlEdVVTLWJ6YW5aWXNQb2V6SDY3d1pHaTRfTTFPQmVtMnpsSlZjcENybllyUkhXcTA4LUE4QUhWWkthQTNwVA?oc=5",
    "s": "韩日检索·韩媒涂装机器人",
-   "n": 7,
+   "n": 10,
    "tz": "政府推进船厂安装智能基站，让焊接涂装机器人作业无碍"
   },
   {
@@ -123,6 +131,13 @@
    "n": 2
   },
   {
+   "d": "2026-04-28",
+   "t": "美国船厂机器人喷砂设施处理逾700艘驳船 - 维度网",
+   "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE16LXFMVENYcHp0WlFzMG93QTRkM1NaenMzV0JSbVhvVVdMRUVHRnk2NVpmVDhSbE5pQmJpTjJkeHFKOGRTZS1WcmtqNXo3azVCSVpVeVRlekY?oc=5",
+   "s": "装备检索·中文除锈喷砂",
+   "n": 1
+  },
+  {
    "d": "2026-04-09",
    "t": "HII Brings In Robotics for Shipyard Grinding, Blasting and Painting - The Maritime Executive",
    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS3ZORmQwNzJmQm95TDZQTElnbF9FQlJVMVFYdkNDNzVlNzZXM3FBVUEtTms0c3ZCZ2RHSG4zWjJVemV3YVZudFU3VmhFRHlLcDRJRlcwZzZvNm03V3ZlbXgwdlEyOGlyd3pSRzQyMEFOLVRPOVJZWVlYbTZpcEt0TWh0M0tZSEpNZHQ3c1JEbTVUTFVKMndOQ0ZVNzRkaEtUUWFsT2toUzI?oc=5",
@@ -142,6 +157,14 @@
    "t": "Seaspan taps robotics firm to automate blast and paint operations - WorkBoat",
    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbWJBbmd4cmw1YjRYdVlRUml3V3Vick1CLVpzMnU5X3VfcDE5S3U4cV9BVkxjREJPUl9FUHBVZHhYZVRrRXlCWms4Zzk2WDlkaERoZlhTTjY1SE1RcC1rZFB5ekFEbFB6a2x6RFRjbWEzSktpbldoZ2ZJZjlKeElQVVREbllKSEdkdklLQWlkb1M5WnUw?oc=5",
    "s": "GN · 喷涂工艺与固化技术",
+   "n": 1
+  },
+  {
+   "d": "2026-02-20",
+   "t": "현대엔지니어링, 외벽도장로봇 국토부 ‘건설신기술’ 지정 - IT조선",
+   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OcEZDd3pKUlQ5M3g5MmtvV2NEcDJ5Qk9oWG1vQ3liQldLaTljVkFIVGxKVWRBRFpCRDlkRFYtSGsxOG1YRkJfSWZDY0JscEpJZWZxemt6a29LQjN5Vndkekc0dU1HRm5VQS10em0wNHPSAXRBVV95cUxQT1JlbXFSLTJIc2pxMl90bGxTNk5QV3VpSWZIdkdtMERPbkJUdFhWNGQ4eFIyYWhxeWF6eGpfTVpOZG1ua2gwZl9vak54T3BIcDNMMkVlWEdnMkNfZGJDOHd2WFhMYVJmaVdLQ1BJNzgwVkFLNQ?oc=5",
+   "s": "韩日检索·韩媒涂装机器人",
+   "tz": "현대엔지니어링（现代工程建设）外墙涂装机器人获国土部‘建设新技术’认定",
    "n": 1
   },
   {
