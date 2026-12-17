@@ -1441,7 +1441,8 @@ def render_html_content(
                     </div>
                 </div>
                 <div class="header-title">热点新闻分析</div>
-                <div class="header-info">"""
+                <div data-ai-system-line="1" style="display:block!important;width:100%!important;max-width:100%!important;box-sizing:border-box!important;flex:0 0 100%!important;margin:6px 0 0!important;color:inherit!important;opacity:.76;font-size:13px!important;line-height:1.5!important;font-weight:400!important;letter-spacing:0!important"><span style="display:block!important">绿色船舶合规与绿能改装决策AI辅助支持系统</span><span style="display:block!important;margin-top:2px!important;font-size:12px!important;opacity:.82!important">技术中心低碳技术研发室出品</span></div>
+                                <div class="header-info">"""
 
     # 使用提供的时间函数或默认 datetime.now
     if get_time_func:
