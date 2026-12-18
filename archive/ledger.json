@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-18",
  "issues": [
   {
    "date": "2026-11-11",
@@ -1753,6 +1753,217 @@
     "new": 0,
     "pool": 3,
     "closed": 0
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "items": 28,
+   "events": [
+    {
+     "cite": 1,
+     "title": "Boat Hull Cleaning in Fort Lauderdale: Barnacle King on Why Winter Water Keeps Hull Growth Going - EIN Presswire",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQR28wdFVfQjVzQWNsS19IcldtMUV2UE54UTY5LWxudjYwa3I2X0tOQ2ZmQWlhMVNFTnhrVFIwa19vbEVBNTJkVEFEMjljYnFfRHoxd3JYTXJTWmRIaVBLQ2RyakowQVk5eTAxTWI1Rk50aDhmRi1lSGNCZ0NNRnBZeGF6cVI4YTh0S1pwemhjM3ZFeEt2aDlLRWN4dzRJNWJIZEZFdXREbFU2b0Qzb1FUaU9qUkFUbE1mQ3hVRFd5bXpadjB1Z25iOHJNM0dOOGRqekkzaEdfSGNiUQ?oc=5",
+     "src": "GN · 防污底公约与生物杀灭剂",
+     "stage": "other"
+    },
+    {
+     "cite": 2,
+     "title": "Tech Acquires ECONEA® to Expand Marine Antifouling Technology Portfolio - Howl.Link",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBTR0hsZU1wYVlzbW5DR2F1QUFTSmpRSFRfU19wdWNVQ0JvVXU0OUN6ME9LQ2NpOWtia3kw?oc=5",
+     "src": "GN · 船舶涂装总览",
+     "stage": "other"
+    },
+    {
+     "cite": 3,
+     "title": "NYK Line and Neptune Robotics to participate in robotic hull cleaning programme. - Dry Bulk",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObktpMGdwMkxDRmJMWjg0WTh6RkJSQWNmbGFCRzBwRzdENGRJU0UzcVlfZ0tWVG5qZlhFOGpLbWxRdFUyWGdFTFlhZmZWZ3pWcHE0RzhpN1JyN2dXc2QxTHV5eUh6UVkxTDM5UkdhcmhvZkdIOXZNTFJwQnVsMzg4LUxXbDhoV1RSa0ctVXY1eHlOUUs0YnI3OEF4VXBLMDA4S3gxOHQzdC1rZktNMmJoV3hnQklsbWZRVl9aVDFQZUdxVVF5NEJHbHBB?oc=5",
+     "src": "GN · 防污底公约与生物杀灭剂",
+     "stage": "other"
+    },
+    {
+     "cite": 4,
+     "title": "NYK Car, Bulk Carriers to Support Testing of Neptune Robotics Hull Cleaning Technology - Marine Link",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQY0dsTGxQQVVrUFZMX1JLd2FMekdOSVJHSWFiMDRJTk44SkM4WDJFZmRSR0xiRDB2UEN1ZlkwM19iTXZ0OEdBY3Z3TXBLek5vRmdub0x0Z2thQ0tweWh6SnJSNS1nNVJVYkdxSl8wblQ1RWhOSHk5LVlfd2EyV3MxNmVB?oc=5",
+     "src": "GN · 防污底公约与生物杀灭剂",
+     "stage": "testing"
+    },
+    {
+     "cite": 5,
+     "title": "NYK and Neptune Robotics join MPA hull cleaning innovation programme - Data Portuaria",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOa083R20taWtpQzJpYWJCRzB2VjRrQ1BDZjBOMnh5Xy14b05sUDVPTGNCa1BOU2tGYU9ablRZMHcyeERrOXZnanVac3Q0SnFEcmlCSWxseFdXM3l0NGgtRlhaM1JKT0ZRMWNCWG1LVXhRa0Y5Z05TV255aEUzazc4ZkhOWlFSajVibEtsUTJ5Q2tPc0xYRTg3eEZNY0dTdTZFNDJPdXdrSEQwLUwzLUV3dy12ZjJ4bkkwMkdraDRNWDY2RzhWMHc?oc=5",
+     "src": "GN · 防污底公约与生物杀灭剂",
+     "stage": "other"
+    },
+    {
+     "cite": 6,
+     "title": "I-Tech Acquires Antifouling Assets from Janssen Pharmaceutica",
+     "url": "https://www.european-coatings.com/news/markets-companies/i-tech-acquires-antifouling-assets-from-janssen-pharmaceutica/",
+     "src": "European Coatings",
+     "stage": "other"
+    },
+    {
+     "cite": 7,
+     "title": "SWEN leads AliciaBots Series A for robotic hull cleaning - Dealroom",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ1hORWx5ZWtUa1VURjRfNUdmUGNIN1hqb0hKUGNzQTh6UzJsU1ozMS01enN2UVVYcG1VLVdlNEQ5WmNRd1JsMTM4RTBYVV9lelZqdmkxSWgtX1NKVV9UaHF6N0dnNTRYR3Z2SE01UlhCWHZIUnJaNkF6NGhEdWtCVTA5cFZRT3VfN2cxSkRqcXduOHFY?oc=5",
+     "src": "GN · 防污底公约与生物杀灭剂",
+     "stage": "other"
+    },
+    {
+     "cite": 8,
+     "title": "AliciaBots secures investment to expand robotic hull cleaning - Smart Maritime Network",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc3NQdzRlTXJVMVNJcG9uck80MGQxVG11ZzhoWUlWbDBzeDMzc0I1QXpZNm1SQnlUc1hkMEU2Nk9RdC1DMlF3cGROMldGRGNMV3JhMExNTGlOTkdNMUlXZFBvbDVjU2xfdFF4YXFkeUJQcHZnOTVQZmNBMkdmblV0cDZNT19TVnItMzQtbDhBODh6NXFGWGZtZHB4bGxiaGpIWWVPZHhNNFZWZw?oc=5",
+     "src": "GN · 防污底公约与生物杀灭剂",
+     "stage": "other"
+    },
+    {
+     "cite": 9,
+     "title": "NRL Finds Marine Bacteria Resist Copper Coatings On Navy Ships - Ocean News & Technology",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQzJFSHI0akNDMTJ2TXg5aDVseDlQbzN6bm1mTHlOY0JtSnp3eHZGSnlibDhwcTZLTS1RYmVQTDhGYWRXTVBWU3RtUklRQVFXTVlDRGhvVVNsakt3TFZHak5fc2IzZkdDaEdTT2U3NHh0SXFqck5WV01UUlFhc1RVQTZCbms2cTI2N3k1MjJvaDVveUVlSjVHa1AwSUctNV9aQTZpV3pTN3AyNjRGelE?oc=5",
+     "src": "GN · 船舶涂装总览",
+     "stage": "other"
+    },
+    {
+     "cite": 10,
+     "title": "Green Antifouling Coatings For Ships Biocide Free Market in South Korea: Size, Trends and Forecast to 2035 - IndexBox",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRW5YUFV6b3RrSWx5Z2FROFFJMzhMQU5EOVFMYU5hVmVxVEVUejlhbnpTc05EQW5fcGdtenZFLTNKQXYyRGlxV044UUtBTzV2ZFlKcHRYbzBjMFc2cnc0cUg4RHlKeDR0VlNwNXBXWnIyX0FuU1M1U0NiaDY3Q24zV2RJaEFwbUEyUlV6V25oUHdVdUs4MXVmbGY2d1c3ODNNYUNkbE5ZWnBfeGlyeHBidEc0ZjF3RmZiSzB4ckItcmtnclFmbVNhZ2ZhSEt4SU1KSkd3ajRzNlJ3UQ?oc=5",
+     "src": "GN · 船舶涂装总览",
+     "stage": "other"
+    },
+    {
+     "cite": 11,
+     "title": "Robotic Hull Cleaning By Neptune Robotics To Be Assessed By DNV Under Singapore Maritime Programme - Marine Insight",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMWxSLTdWclhYNF9PREtGVUh4Z24yWXNWazB0TEdYLWg4c2sxd0tiejVLMTVTYUZMYzhhR3lPeWpGNWhuOGxjTUpXUk1rTVVTVFlpYmxtbUoxUTA0cUdQUkcwWHRtNUVzN3J4LTJrQ1lwSWtMcG1uZHVEVnRISWZKRW52alVkcWtPZVRn?oc=5",
+     "src": "GN · 防污底公约与生物杀灭剂",
+     "stage": "planned"
+    },
+    {
+     "cite": 12,
+     "title": "Neptune Robotics and DNV Sign Agreement to Standardize Robotic Hull Cleaning - Data Portuaria",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSG1lQko4amZDbHJQUW1EUjN4TklmTklhUDJtQk5zTXYzZFB4T0FZSWNzaGNmcVdkbC1QT1ZaQ0FrMG1ua1Yxd1d3ek5KR21uYkhncURWRDBSeHFaMVRrLTg0aW9waFJDU1VELVd3TTRhNHR4eEVreVJLWTVfZmVoX1ludU53dDJRTmNqNm9qNGpyX0VkVTQ4d3VvbWN3Z1NlUl9TckpzMzNjeWxYNnI2ZmpJUUJTbXIwN19YeFRtQ2k?oc=5",
+     "src": "GN · 防污底公约与生物杀灭剂",
+     "stage": "policy"
+    },
+    {
+     "cite": 13,
+     "title": "Neptune Robotics and DNV seek verified data on hull cleaning savings - Digital Ship",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd2tRdDYzcE1fUlZLdndGSzZjVUxZdUhFYXNOSHlXcUVHVnRjbFdPbmxvZUxsem42N0RwcWtsWmR2UlNfb3BmMzRRRXZUR1lYbkdHd0FtcW5tdDl2NWl3S1EtUkhpcGlwZ0pHM2VhS3h5NWxhdmJsQVJIOEJtS2VVeVM4OHJyWGhBbDUtLWdQVzhRZmRxUEUtUjdCakVUMkVJMHpESmVwWWR2NjA2ZDJj?oc=5",
+     "src": "GN · 防污底公约与生物杀灭剂",
+     "stage": "other"
+    },
+    {
+     "cite": 14,
+     "title": "Neptune Robotics and DNV to Verify Fuel Savings from Robotic Hull Cleaning - Ship & Bunker",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdVpDMWYzdXlnX0xvSUNiWUUxUk5jMlVYN0pBSGp2MVFmSHhveGMyNExKMGs0WjFBRHNYLWd5QTFPR1haS0FheGZrd0hjQS1YcjBnWThEY3l2bnB4bGdoZUdFZjFZcnhVcElyczlOS2dJeE5MdmZCMDNhSlBzVlppTlJQSEYtRUlQcklvZFpiR0loeTF3c3UydWlrOW5LZzJqRnFfa2V0c0Y4SGVkTk9ERmFjWXVmUE9pS3c?oc=5",
+     "src": "GN · 防污底公约与生物杀灭剂",
+     "stage": "other"
+    },
+    {
+     "cite": 15,
+     "title": "DNV to Assess Neptune Robotics Robotic Hull Cleaning, Inspection Technology - Marine Link",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbjlSS095VVg5N2N2N0dSR0VOWnZOR3VEQWpUeXlEeUFraXFpb2NRM1g0ZDB2aU95WHppWXdMVDc4LXU3S3BNbkxWMnhaRm1KejdRcEtOc2cycm1mR2VBeThmZWVZN1g2X3BMWGJtWFNGNkRsSW9vcXhkaW5Tb3kyRkZhTmNVQQ?oc=5",
+     "src": "GN · 防污底公约与生物杀灭剂",
+     "stage": "other"
+    },
+    {
+     "cite": 16,
+     "title": "Neptune Robotics and DNV move to set hull cleaning benchmarks - Splash247",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaXI4TUpMemcwRVVCaTZzU2x2WkVKdVlXdWJOeEpVdzhwRGlhbEh2QjZ5N2pvZHplUTc1Z2pEVW4xRWxRbGdkOWlyQXQ0OWxVWTNvUlV2elE0MjRfaXNjRmxRVWRRRzlDU0VLdUppbkMzZmp0RGpOLVJCTEhwemN3RWU1Q3ZHVXh5QUhmQQ?oc=5",
+     "src": "GN · 防污底公约与生物杀灭剂",
+     "stage": "other"
+    },
+    {
+     "cite": 17,
+     "title": "Neptune Robotics and DNV Sign MOU on Robotic Hull Cleaning and Inspection Standards under MPA Innovation Programme - PR Newswire",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQWjJ6d0p2NDdVQWJYMDlnM2pkOFFkNDRTU1VXcFdBQThmakVhOG91a0Y2VjN2V0dwdk04MXpzSmF2c1k2LXg2dlQzaFJOc2I4VDNWazZSb0EwQ0d5OXBsSWlCOXVwMExyWXhWQnFydW9NRUtZaHVnUWNrTE5TQ1BUc181QUhGN0ZoNVdIV2dEaFl0MDBwSU90SmR5M05YRTdTSk5yZmdOYXYzLXhWTE50Z0lTZVhXX1hnMHlDQTJhc0RLLTEyaVBPaklHTVk0Zko4SmFUaFZUN0ljbW9xS0k0S1c0d0czaV8tRHo5REVOcldYVzdYVjF6MjJBVzA2UEc0dUdYU2ZB?oc=5",
+     "src": "GN · 防污底公约与生物杀灭剂",
+     "stage": "policy"
+    },
+    {
+     "cite": 18,
+     "title": "JSW Dulux Strengthens Leadership in Decorative Paints",
+     "url": "https://www.european-coatings.com/news/people-careers/jsw-dulux-strengthens-leadership-in-decorative-paints/",
+     "src": "European Coatings",
+     "stage": "other"
+    },
+    {
+     "cite": 19,
+     "title": "夯实涂装作业生产品质！招商船舶青岛船厂投用高效生产设备- 船厂动态 - 国际船舶网",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52ekJydTVjTVhXNzBrLTg2a0s0elNIZEpteUZPQWNoOGVvOFJ0cDFveXZRa1oyeHFjTDU4Wm1sNU5uNlAxMXVzR3EyOW15bjRuZ09wOTByZmVZNzd0c1JVZnZzRVhIWExaeXQ0THVmalA?oc=5",
+     "src": "GN · 修船除锈与涂装装备中文",
+     "stage": "other"
+    },
+    {
+     "cite": 20,
+     "title": "Registration Opens for AMPP Maritime Coatings Contractor Forum in Mobile - The Detroit News",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTjJYcnYzelI4X1V4TDA2Z0l3aXBCeGJJNjVUQXBMVFJLSUZ2VEFTR3I0OHR0TERqNDh5UlowXzRDWno3UWw0MG9VTk5QLThfMFV1VDBvSVhabGdkM21WbWZDV0NqcXFzYWNUTTZxTnFsZFJteG5pdzd3b1RmZnEzTENHM3BOc0dXS1doZzVtQ1cxc2lvcXppQ3VnOVBmVGM2d2V2cldmYzhvVklMclNoY00wZGh1QTd2SVR5NEdFVHlzZUstRUl3?oc=5",
+     "src": "GN · 船厂喷涂与表面处理",
+     "stage": "planned"
+    },
+    {
+     "cite": 21,
+     "title": "KCC's ceramics, marine coatings named world-class products for 18th consecutive year - 헤럴드경제",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1kVll3eE5seDZKbW9KdnZ5M2xzREozREFmWkEzQ1RoRFJLUFA0bW5xOUpKckhrbGRmWGJIbUVYUnFyTTFpSHVGcmdLbW9xRmVSZ0M3QmEwMA?oc=5",
+     "src": "GN · 船舶涂装总览",
+     "stage": "other"
+    },
+    {
+     "cite": 22,
+     "title": "VESSEL REVIEW | Lucayan – Grand Bahama Shipyard acquires floating dry dock with 130,000-tonne lifting capacity - Baird Maritime",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPa2RlNjFyUzhQWWEwVGdkM1hRSV9KZUNDc1plaTMtMzluZG1FV1MwT1JQNVI3UkdJdEVQR2xSM2JiZWZkVDVNMUdqY2plaVBBODREWHk4bXJpcHFjcU9nMVV2MUxaQzlibTdmSmRMS3RQUHNhS0x4NGhWZFRFdjlYd0lnd0ZaSEpwNS1CbllCalpmQkxYQXl1U1Rn0gGnAUFVX3lxTE1hdi0waDU2V0kzMGhxWlNvTVdsTUV2TEdCV1pKb2JPSFZKdFlIS0Y0NWZ1WXZVVlZEa1NQSHJRZklPa3p1MGJDd1pFdUo5WTYyWFNNcWkyMnZXWm1TQ0ZaS0hXVWJXUm1iU1pCVm8wV3VwQzlkQXlBYWxIN1hIQlZ6ZHNCUzdlNm1LQ3JUeHgwUHJXWnNhMWgzaVBTMGNWLTY0dWwzM0ZJ?oc=5",
+     "src": "GN · 船厂涂装与干坞作业",
+     "stage": "other"
+    },
+    {
+     "cite": 23,
+     "title": "Propspeed coating delivers 1.8-point efficiency benefit in trial - The Motorship",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOThkV0YtUXhJOEM2eEdhbndJdnIzeWRnUTNhNDM5amh3aWtNeGdLRHNrNkJMaWtDQmJ5dGdfU1R0VTVsUlI2ZEVTVzdERS1LUnFoTnJ0a2VkbGNCbHNtN2ptS1VJUF9TNUNkcFdUUVllRGdTWTYyc1RqdkZmOGFqeWJfOWxwOVFPVlp4M1NxUWl3Q3ZNZmdJWksyQ25PRDRPY2hESTh0Q05tcWFBUXE1anJYMA?oc=5",
+     "src": "GN · 船体清洁与污损管理",
+     "stage": "testing"
+    },
+    {
+     "cite": 24,
+     "title": "Manufacturers respond to Premier Marinas lift out ban on silicone antifouling boats - Practical Boat Owner",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNmd1ZGFDcldadTk2eFc5UTBYWmt3bm9fbnNXNlI3R3B5TFBKZDFfM010bWptMUFlZVBVb09YTUk1LWlOOVM2WFhjM3EtNzRqY1lXcTlEQWtsdXVyY0NRUEl4MzFWYTF4UXgyeTh4Z2gyN094QndFcEI5V0MwU2Q0a2hMOGZqTFpTNC1ST001R0l1Nm5rYVp2TGZIUGt1WjFTcXUtREZMZ1pDQnJ3ajZma1ZNYXVhcXBn?oc=5",
+     "src": "GN · 船舶涂装总览",
+     "stage": "other"
+    },
+    {
+     "cite": 25,
+     "title": "AMPP Calls for Global Study of Ship Coating Performance Nearly Two Decades After Adoption of IMO Standard - EIN Presswire",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaDZvdnhVQ2lPUk41TmFhQXN6QjU5NE9yS1lHMFYtUWliQzNNOXpLMU93aWF2Z3hfZko2RkU3TVl4Y092N1ZZMFQ4dHpkMmVPVXF2QTlYNF82aS0yUjRNczdkZjItZWNSZDNaY25MOUN2ZXRhZU1DUURyenFndWJLdF9qU3JLZXFaSFE5Y1lVZG9IMzhkSHBmQWpHU2xlMlhmeTJnOHRwUHdwaGkwSWxmb2YwOGY3dnp4QUtBZmdOTlM4RG4ybjV6Z2JPb0ZXTDFBTmhEYVgtQUJpZTFqeFJSZ241elR4aWM?oc=5",
+     "src": "GN · PSPC与涂层标准",
+     "stage": "policy"
+    },
+    {
+     "cite": 26,
+     "title": "AMPP Strengthens Maritime Corrosion Protection Efforts a IMO - Inspenet",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8tbVNtZ3hqbVJSS21feExUTFRVZ1FKMkk2aXRldFFnOFFjc28xcGMxY0JtZXl0b3cwQUljaHNYMGNablBIMFh1ZlJ3dEVmSGNiQUhTREpXajd1cVVna3VxR3dUdUNOSGpiZ2RPanpScEwzdw?oc=5",
+     "src": "GN · IMO决议与涂层生效",
+     "stage": "other"
+    },
+    {
+     "cite": 27,
+     "title": "AMPP Advances Maritime Corrosion Management and Sustainability Through Three IMO Technical Papers - Florida Today",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSDhDc0ZzRTRXSlJOdzNINVRkcTJNTkNnZlFIYy1GTm9sNEhNMUZJcENubEdrNi03eFd5U3NOSTlxMTVVcG1KbURpSl9aR1pISWp6RmRwNDd0UWNERldnNm14eGo4NDVjNVp2enl6Ykw5dExVd3h3NHpJeFZ0d1Fra1JiM1AtallZTE9qOGJOMmJ4QVI5cGJhamJYb2VrQjJDc1E3Z0Nqd3ZuVGNHYjJiY0QtdGZHTWdSQ09PellPRGtjaktrM0kxdHFNZkd0c2hwY2hYdFJmVjVDMGhZb1VHOTlVUmpLb3BJSEE?oc=5",
+     "src": "GN · IMO决议与涂层生效",
+     "stage": "other"
+    },
+    {
+     "cite": 28,
+     "title": "招商轮船62000吨多用途重吊船“明勤”轮完首次坞修特检- 维修改装 - 国际船舶网",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRnlqTGg2UHNkcHdYQzVmaGxQU1B4ZnZEcU9ZNnhTNWVwUS1KVmdOV1BoQlFYVVRKWVI1X2REVUhhNDFwTkVQaUc2cTU0V1VGaXU5cjh4SElaeG5iMF9NV2J5MVFha0p1Z3Bmc0lVSk5WWkk5WnlzYzJyU1VCRFNkRjNVSQ?oc=5",
+     "src": "GN · 修船除锈与涂装装备中文",
+     "stage": "other"
+    }
+   ],
+   "summary": {
+    "done": 0,
+    "policy": 0,
+    "progress": 4,
+    "watching": 3,
+    "new": 2,
+    "pool": 4,
+    "closed": 4
    }
   }
  ]
